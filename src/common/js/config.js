@@ -51,6 +51,7 @@ export const CIRCLE_SCREEN_PRODUCTS = [
   "marconi_o62m_watch",
   "xiaomi watch s4 41mm",
   "xiaomi watch s5 46mm",
+  "xiaomi watch s5 41mm",
   "xiaomi watch s5 esim 46mm"
 ]
 
