@@ -43,6 +43,7 @@ export const NARROW_RECT_SCREEN_PRODUCTS = ["xiaomi smart band 9 pro", "xiaomi s
 
 /** @type {string[]} 圆形屏设备 */
 export const CIRCLE_SCREEN_PRODUCTS = [
+  "Dev Product",
   "xiaomi watch s3",
   "xiaomi watch s3 esim",
   "xiaomi watch s4",

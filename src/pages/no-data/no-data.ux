@@ -34,7 +34,7 @@
             <div class="no-data__qr-box">
               <qrcode
                 class="no-data__qr-code"
-                value="https://www.yuque.com/zaona/weather/syncer"
+                value="https://weather.zaona.top"
               ></qrcode>
             </div>
           </div>
